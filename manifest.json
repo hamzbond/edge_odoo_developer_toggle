@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Odoo Dev Mode Toggle",
+  "version": "1.0.0",
+  "description": "Quickly toggle Odoo developer mode with a single click. Enable debug parameters instantly without manually editing URLs.",
+  "author": "Developer",
+  "homepage_url": "https://github.com/hamzbond/odoo-dev-toggle",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Toggle Odoo Dev Mode"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["*://*/*"],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
